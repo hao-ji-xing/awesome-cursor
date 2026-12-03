@@ -18,6 +18,7 @@ A list of cursor topics.
 - [agenttrace](https://github.com/luoyuctl/agenttrace): A local CLI/TUI for Cursor exports and coding-agent session history diagnostics. ![GitHub Repo stars](https://img.shields.io/github/stars/luoyuctl/agenttrace)
 - [Agent Teams AI](https://github.com/777genius/agent-teams-ai): A free, open-source desktop app for autonomous coding-agent teams, with Cursor Agent support, task delegation, inter-agent messaging, a live Kanban board, and code review. ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai)
 - [cursor-agent-service](https://github.com/AxLabs/cursor-agent-service): Run the Cursor CLI agent worker as a native OS service on Linux (systemd) or macOS (launchd) so you can deploy and run your own self-hosted agents. ![GitHub Repo stars](https://img.shields.io/github/stars/AxLabs/cursor-agent-service)
+- [Dingtu](https://github.com/guowei-3399/dingtu-client): Open-source (MIT) multi-account & isolated multi-instance desktop/Android workbench for Cursor (`--user-data-dir` secondary profiles + atomic credential switching), Claude Code, Codex, Windsurf, and 13 other AI tools, with 5h/weekly quota monitoring and OS keychain storage. ![GitHub Repo stars](https://img.shields.io/github/stars/guowei-3399/dingtu-client)
 
 ## Extensions
 
