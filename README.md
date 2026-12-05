@@ -1,5 +1,7 @@
 # Awesome Cursor
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 A curated collection of tools and resources for Cursor (AI Code Editor).
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/hao-ji-xing/awesome-cursor) 
@@ -58,6 +60,7 @@ A list of cursor topics.
 ## MCPs
 
 - [smithery.ai](https://smithery.ai/): Smithery is a platform to help developers find and ship language model extensions compatible with the Model Context Protocol Specification.
+- [zambo](https://github.com/zambodotdev/zambo-mcp): Give your AI hands. One URL. Type a job. Get a receipt. 153 tools behind one remote MCP endpoint. Free trial: 72 hours from the first successful work tool, no card, no account, one-click install for Cursor. ![GitHub Repo stars](https://img.shields.io/github/stars/zambodotdev/zambo-mcp)
 - [cursor-mcp-installer](https://github.com/matthewdcage/cursor-mcp-installer): Installs MCPs in cursor for you, give it a git URL and let it rip.  ![GitHub Repo stars](https://img.shields.io/github/stars/matthewdcage/cursor-mcp-installer)
 - [browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp): Monitor browser logs directly from Cursor and other MCP compatible IDEs.  ![GitHub Repo stars](https://img.shields.io/github/stars/AgentDeskAI/browser-tools-mcp)
 - [Cursor MCP](https://github.com/johnneerdael/multiplatform-cursor-mcp): Cursor MCP is a bridge between Claude's desktop application and the Cursor editor, enabling seamless AI-powered automation and multi-instance management. It's part of the broader Model Context Protocol (MCP) ecosystem, allowing Cursor to interact with various AI models and services through standardized interfaces.  ![GitHub Repo stars](https://img.shields.io/github/stars/johnneerdael/multiplatform-cursor-mcp)
