@@ -30,6 +30,7 @@ A list of cursor topics.
 ## Plugins
 
 - [Kling AI](https://github.com/klingai-tech/cursor-plugin): Official Cursor plugin (Global, v1.4.2) bundling a rule and three skills with OAuth access to Kling’s hosted MCP for image/video generation, motion control, Elements, credit checks, and task tracking. Uses Global account credits. ![GitHub Repo stars](https://img.shields.io/github/stars/klingai-tech/cursor-plugin)
+- [Kling AI China](https://github.com/klingai-tech/cursor-plugin/tree/cn): Official Cursor plugin for China accounts (v1.4.2), bundling a rule and three skills and connecting to the separate China OAuth MCP endpoint (`https://klingai.com/mcp/plugin`). Generation uses China account credits. ![GitHub Repo stars](https://img.shields.io/github/stars/klingai-tech/cursor-plugin)
 - [Cursor Plugin Factory](https://github.com/ofershap/cursor-plugin-factory): 16 open-source plugins for Cursor covering framework best practices, security, and behavior modifiers. ![GitHub Repo stars](https://img.shields.io/github/stars/ofershap/cursor-plugin-factory)
 - [vibe-guard](https://github.com/ofershap/vibe-guard): Always-on security guardrails for AI-generated code. ![GitHub Repo stars](https://img.shields.io/github/stars/ofershap/vibe-guard)
 - [think-first](https://github.com/ofershap/think-first): Plan-before-code behavior modifier. ![GitHub Repo stars](https://img.shields.io/github/stars/ofershap/think-first)
