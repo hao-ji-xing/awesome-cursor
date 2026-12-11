@@ -18,6 +18,7 @@ A list of cursor topics.
 - [agenttrace](https://github.com/luoyuctl/agenttrace): A local CLI/TUI for Cursor exports and coding-agent session history diagnostics. ![GitHub Repo stars](https://img.shields.io/github/stars/luoyuctl/agenttrace)
 - [Agent Teams AI](https://github.com/777genius/agent-teams-ai): A free, open-source desktop app for autonomous coding-agent teams, with Cursor Agent support, task delegation, inter-agent messaging, a live Kanban board, and code review. ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai)
 - [cursor-agent-service](https://github.com/AxLabs/cursor-agent-service): Run the Cursor CLI agent worker as a native OS service on Linux (systemd) or macOS (launchd) so you can deploy and run your own self-hosted agents. ![GitHub Repo stars](https://img.shields.io/github/stars/AxLabs/cursor-agent-service)
+- [Verre](https://github.com/EveningStudy/verre): Lightweight (~14 MB) MIT-licensed Rust + Tauri 2 desktop and headless web (`verre serve`) client that runs Cursor Agent CLI alongside Claude Code, Codex, and 19+ ACP coding agents in one window with zero prompt/MCP injection, raw JSON wire logs, and LAN/Tailscale mobile approvals. ![GitHub Repo stars](https://img.shields.io/github/stars/EveningStudy/verre)
 
 ## Extensions
 
