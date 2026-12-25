@@ -90,6 +90,7 @@ A list of cursor topics.
 - [seo-analysis](https://github.com/nowork-studio/toprank/blob/main/seo/seo-analysis/SKILL.md): SEO audit skill for Cursor, Claude Code, and Codex with Search Console, PageSpeed, keyword research, metadata, and schema checks. ![GitHub Repo stars](https://img.shields.io/github/stars/nowork-studio/toprank)
 - [TokRepo Search Skill](https://github.com/henu-wang/tokrepo-search-skill): Cross-platform TokRepo skill for finding and installing AI assets including Cursor rules, MCP configs, prompts, and workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/henu-wang/tokrepo-search-skill)
 - [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) — Claude Code skill for public SEC EDGAR + market data: `/analyze`, `/score`, `/compare`. MIT.
+- [Bump.fm Artist Audio & Rig Tools](https://github.com/BumpIntoPresent/bump-tools-mcp): 8 modular Agent Skills and Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner, and MIDI tools (free Bump.fm Artist Account). Install: `npx skills add BumpIntoPresent/bump-tools-mcp`. [Connect Portal](https://tools.bump.fm/mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/BumpIntoPresent/bump-tools-mcp)
 
 ## Config Sync
 
