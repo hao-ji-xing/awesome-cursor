@@ -26,6 +26,7 @@ A list of cursor topics.
 - [Cursor Stats](https://github.com/Dwtexe/cursor-stats): A Cursor extension that displays your Cursor Subscription usage statistics in the status bar. ![GitHub Repo stars](https://img.shields.io/github/stars/Dwtexe/cursor-stats)
 - [stagewise](https://github.com/stagewise-io/stagewise): stagewise is a browser toolbar that connects your frontend UI to your code ai agents in your code editor. ![GitHub Repo stars](https://img.shields.io/github/stars/stagewise-io/stagewise)
 - [Cursor MCP](https://github.com/2029193370/cursor-mcp): Multi-channel MCP sidebar for Cursor with concurrent workspaces, per-window binding, image/file attachments and session memos. ![GitHub Repo stars](https://img.shields.io/github/stars/2029193370/cursor-mcp)
+- [Session Control](https://github.com/Tempuskg/session-control): Saves Cursor, Claude Code, Codex, and Copilot chats as JSON files in your repo, linked to the branch and commit, and resumes them as context in a new chat. Install from [Open VSX](https://open-vsx.org/extension/darrenjmcleod/session-control). ![GitHub Repo stars](https://img.shields.io/github/stars/Tempuskg/session-control)
 
 ## Plugins
 
