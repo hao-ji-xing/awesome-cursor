@@ -81,6 +81,7 @@ A list of cursor topics.
 - [MemoryPlugin](https://help.memoryplugin.com/integrations/remote-mcp-server): Long-term memory shared between Cursor and 21+ AI tools (ChatGPT, Claude, Gemini) over MCP. Store, search, and recall memories organized in buckets; hosted remote server with OAuth or local `npx @memoryplugin/mcp-server`.
 - [Hexis](https://github.com/Bevel-Software/Hexis): Git-backed platform for skills, tools, and context for AI agents, available to Cursor through a remote OAuth MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/Bevel-Software/Hexis)
 - [ParlayAPI MCP](https://github.com/JacobiusMakes/parlay-api-mcp): Sports odds and source coverage for personal or internal research, with keyless discovery and authenticated access using your own API key. ![GitHub Repo stars](https://img.shields.io/github/stars/JacobiusMakes/parlay-api-mcp)
+- [OmniDoc MCP](https://github.com/lamg-Chen/omnidoc-mcp): MIT-licensed local stdio launcher for the free [OmniDoc](https://omnidoc.top/) desktop app (Windows, macOS, Linux) letting Cursor create, read, edit, render, and translate PDF, Word (`.docx`), PowerPoint (`.pptx`), Excel (`.xlsx`), and `.udoc` files (44+ documented tools; 56 in latest desktop runtime; local editing/conversion free and offline, cloud translation/publishing require a signed-in account). ![GitHub Repo stars](https://img.shields.io/github/stars/lamg-Chen/omnidoc-mcp)
 
 ## Skills
 
