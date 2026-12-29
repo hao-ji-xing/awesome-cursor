@@ -94,6 +94,7 @@ A list of cursor topics.
 ## Config Sync
 
 - [vsync](https://github.com/nicepkg/vsync): Sync Skills, MCP servers, Agents & Commands across Claude Code, Cursor, OpenCode, and Codex. One command syncs everything with automatic format conversion. ![GitHub Repo stars](https://img.shields.io/github/stars/nicepkg/vsync)
+- [start-vibing-stacks](https://github.com/0x57-1/start-vibing-stacks): CLI (`npx start-vibing-stacks`) that detects 8 stacks and generates/syncs `.cursor/{rules,mcp.json,hooks.json}`, `.agents/skills/`, `AGENTS.md`, same-worktree file leases, and `svs-peers` MCP across Cursor, Claude Code, Codex CLI, Kimi, and Grok. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/0x57-1/start-vibing-stacks)
 
 ## Other
 
