@@ -82,6 +82,8 @@ A list of cursor topics.
 - [Hexis](https://github.com/Bevel-Software/Hexis): Git-backed platform for skills, tools, and context for AI agents, available to Cursor through a remote OAuth MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/Bevel-Software/Hexis)
 - [ParlayAPI MCP](https://github.com/JacobiusMakes/parlay-api-mcp): Sports odds and source coverage for personal or internal research, with keyless discovery and authenticated access using your own API key. ![GitHub Repo stars](https://img.shields.io/github/stars/JacobiusMakes/parlay-api-mcp)
 
+- [Ruvrel](https://github.com/ruvrel/ruvrel): Zero-dependency CLI and MCP server that masks real `.env` secrets with deterministic fake values so AI coding agents like Cursor and Claude Code never see sensitive keys. ![GitHub Repo stars](https://img.shields.io/github/stars/ruvrel/ruvrel)
+
 ## Skills
 
 - [agentskill.sh](https://agentskill.sh): Browse and install 44k+ skills for Cursor, Claude Code, Codex with security scanning. Use `/learn` command for one-click install.
